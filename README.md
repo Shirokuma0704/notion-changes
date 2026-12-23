@@ -83,6 +83,10 @@ python -m unittest discover tests
 
 가짜 노션 데이터를 만들어서 시험해요. 실제 노션 내용은 쓰지 않아요.
 
+## 라이선스
+
+[MIT](LICENSE)
+
 ---
 
 노션의 로컬 캐시를 읽는 아이디어는 `notion-mcp-fast`를 소개한 글에서 얻었어요. 코드는 따로 썼고, Claude Code와 함께 만들었어요.
